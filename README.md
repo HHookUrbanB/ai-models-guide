@@ -112,3 +112,50 @@ export GOOGLE_API_KEY="your-key"
 ## 📄 许可证
 
 MIT License - 详见 [LICENSE](LICENSE)
+
+
+## 🚀 部署到GitHub
+
+### 快速部署
+1. 运行推送脚本：
+   - **Linux/Mac**: `./push-to-github.sh`
+   - **Windows**: 双击 `push-to-github.bat`
+
+2. 按照脚本提示操作
+
+### 手动部署
+```bash
+# 1. 在GitHub创建仓库（不要初始化）
+
+# 2. 添加远程仓库
+git remote add origin https://github.com/YOUR_USERNAME/ai-models-guide.git
+
+# 3. 推送代码
+git branch -M main
+git push -u origin main
+```
+
+### 部署后设置
+1. 启用GitHub Pages（在Settings > Pages）
+2. 设置仓库描述和主题
+3. 添加仓库主题标签：`ai`, `machine-learning`, `llm`, `tutorial`
+
+## 📊 项目统计
+
+- **模型指南**: 6个主流AI模型
+- **工具教程**: 4个主要工具平台
+- **代码示例**: 多语言示例代码
+- **学习路径**: 从初学者到专家
+
+## 🔄 持续更新
+
+本项目持续更新，欢迎贡献：
+- 添加新的AI模型介绍
+- 更新API使用示例
+- 分享实际应用案例
+- 改进文档质量
+
+## 📞 联系方式
+
+- GitHub: [@HHookUrbanB](https://github.com/HHookUrbanB)
+- 项目地址: [ai-models-guide](https://github.com/HHookUrbanB/ai-models-guide)
